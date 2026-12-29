@@ -1,4 +1,4 @@
-# Professional Analytics: Kafka
+# Professional Analytics: Set Up Kafka
 
 <!-- README opening order
 
@@ -25,7 +25,7 @@
 [![Check Links](https://github.com/professional-analytics/kafka-setup/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/professional-analytics/kafka-setup/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/professional-analytics/kafka-setup/security)
 
-> Install, start, and manage Apache Kafka locally for streaming data projects.
+> Set up Apache Kafka locally for streaming data projects.
 
 <!--
 REQ: Title, badges, and positioning statement appear before anything else.
@@ -33,32 +33,28 @@ WHY: README opens with exactly one page title, credibility signals,
 then a concise scope statement.
 -->
 
-## Kafka Guide
+## Kafka Setup Guide
 
-[**Get Ready**](https://professional-analytics.github.io/kafka-setup/)
+[**Kafka Setup**](https://professional-analytics.github.io/kafka-setup/)
 
-Install, start, and manage a local Apache Kafka broker
+Set up a local Apache Kafka broker
 on Windows (using WSL2), macOS, or Linux.
 
 ## Overview and Scope
 
 This repository provides reusable, cross-platform guidance
-for working with Apache Kafka in professional streaming data projects.
+for setting up Apache Kafka for professional streaming data projects.
 
-- Install and configure Kafka locally.
-- Start and stop Kafka and manage topics.
-- Work with multiple terminals, producers, and consumers.
+- Set up WSL (Windows only).
+- Install Java and Kafka.
+- Configure and verify the installation.
 
-Complete installation once per computer.
-Reuse the operating workflows for each Kafka project.
+Complete setup once per computer.
 
-The guide supports students, instructors, and practitioners.
+The guide supports engineers, analysts, students, and instructors.
 
 Complete [Professional Analytics Setup](https://professional-analytics.github.io/setup/)
 before working with Python projects.
-
-Use [EPIC Workflows](https://professional-analytics.github.io/epic/)
-for professional Python project work.
 
 ## Requirements
 
