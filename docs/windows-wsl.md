@@ -39,11 +39,11 @@ title: "Windows: WSL"
 !!! note "Not needed on macOS or Linux"
 
     Kafka runs directly on macOS and Linux.
-    Continue with [Install Kafka](set-up-kafka.md).
+    Continue with [Set Up Kafka](set-up-kafka.md).
 
 </div>
 
-<div class="ap-os" data-os="win" markdown>
+<div class="ap-os" data-os="windows" markdown>
 
 ## What is WSL?
 
@@ -67,7 +67,8 @@ If you see an error, continue with the installation steps.
 
 ## 2. Install WSL
 
-In PowerShell (run as Administrator):
+Press the **Windows** key, type **PowerShell**,
+right-click it, select **Run as administrator**, and run:
 
 ```powershell
 wsl --install
@@ -114,6 +115,6 @@ wsl
 
 ## Next
 
-Continue with [Install Kafka](set-up-kafka.md).
+Continue with [Set Up Kafka](set-up-kafka.md).
 
 </div>

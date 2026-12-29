@@ -1,5 +1,5 @@
 ---
-title: "Install Kafka"
+title: "Set Up Kafka"
 ---
 
 <!-- Authoring and maintenance guidelines:
@@ -38,7 +38,7 @@ title: "Install Kafka"
     These instructions are intended for setting up a new,
     local Kafka environment.
 
-# Install Kafka Message Broker
+# Set Up Kafka Message Broker
 
 > Set up **Apache Kafka** locally.
 

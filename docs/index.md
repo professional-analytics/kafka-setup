@@ -141,7 +141,7 @@ Use **Clear all** to start over, for example on a new computer.
 
 1. [Windows and WSL](windows-wsl.md) (Windows only;
    on macOS or Linux, mark it done) <span class="ap-time">10 min</span>
-2. [Install Kafka](set-up-kafka.md) <span class="ap-time">30 min</span>
+2. [Set Up Kafka](set-up-kafka.md) <span class="ap-time">30 min</span>
 
 </div>
 
@@ -154,6 +154,5 @@ Common problems include:
 - WSL not installed or not configured (Windows)
 - Java not installed
 
-When issues occur, share a screenshot of the error in the course channel.
-Include the command you ran and the full error message.
-Working through setup issues is part of the course.
+If things don't work, try a web search or an AI assistant.
+When asking for help, share your commands, results, and screenshots.
