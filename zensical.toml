@@ -1,0 +1,123 @@
+# ============================================================
+# zensical.toml (ALL-PY-REPOS)
+# ============================================================
+# Updated: 2026-12-06
+#
+# WHAT: Zensical builds the Markdown files in docs/ into a website in site/.
+#
+# WHY: Professional work must be communicated, not just completed.
+#      A project website explains the purpose, methods, and results
+#      so others can evaluate, reproduce, and reuse the work.
+#
+# REQ: pyproject.toml docs dependency group includes zensical
+#      and mkdocstrings[python] (for the API page).
+#
+# OBS: The menu is built from the files and folders in docs/.
+# OBS: Zensical's standard Markdown extensions are on:
+#      !!! notes, ??? collapsible notes, <details markdown>,
+#      mermaid diagrams, task lists, tabs, and code highlighting.
+# OBS: docs/api.md is generated from docstrings in src/.
+# OBS: The docs workflow publishes site/ to GitHub Pages.
+#
+# HOW: Build to check for errors, or preview in a browser
+#      (refreshes as files change; Ctrl+C stops):
+#
+#   uv run --group docs zensical build
+#   uv run --group docs zensical serve --open
+# ============================================================
+
+[project]
+site_name = "Professional Analytics | Kafka"
+site_url = "https://professional-analytics.github.io/kafka-setup/"
+repo_url = "https://github.com/professional-analytics/kafka"
+repo_name = "professional-analytics/kafka"
+site_description = "Set up Apache Kafka locally for streaming data projects."
+docs_dir = "docs"
+site_dir = "site" # WHY: Generated output; ignored by Git.
+edit_uri = "edit/main/docs/" # WHY: "Edit this page" links to GitHub.
+
+extra_css = [
+    "stylesheets/extra.css",
+    "stylesheets/professional-analytics.css", # WHY: Shared Professional Analytics look and OS picker.
+]
+extra_javascript = [
+    "javascripts/professional-analytics.js", # WHY: OS picker, progress, and animation controls.
+    "javascripts/read-aloud.js",     # WHY: Optional Read Aloud.
+    "javascripts/concept-quiz.js",   # WHY: Optional Concept Quiz.
+    "javascripts/view-analytics.js", # WHY: Optional View Analytics.
+    "javascripts/ai-assistant.js",   # WHY: Optional AI Assistant.
+    "javascripts/show-me.js",        # WHY: Hide help switch for Show me blocks.
+]
+
+nav = [
+    { "Home" = "index.md" },
+    { "Windows: WSL" = "windows-wsl.md" },
+    { "Set Up Kafka" = "set-up-kafka.md" },
+]
+
+[project.extra.analytics]
+provider = "google"
+property = "G-YV5GSEDP3R" # WHY: Professional Analytics GA4 Measurement ID (shared with setup).
+
+[project.extra]
+social = [
+    { icon = "fontawesome/brands/github", link = "https://github.com/professional-analytics/kafka" },
+]
+
+# WHY: Same Markdown extensions as setup; snippets needs this table,
+#      and listing any extension replaces Zensical's default set.
+[project.markdown_extensions]
+admonition = {}
+md_in_html = {}
+attr_list = {}
+pymdownx.details = {}
+pymdownx.tasklist = { custom_checkbox = true }
+pymdownx.superfences = { custom_fences = [{ name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }] }
+pymdownx.snippets = { base_path = ["includes"], check_paths = true } # WHY: Fail the build if an include is missing.
+
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"]
+
+[project.plugins.mkdocstrings.handlers.python.options]
+docstring_style = "google"
+show_submodules = true
+show_source = false
+
+[project.plugins.search]
+lang = "en"
+
+[project.theme]
+features = [
+    "content.code.copy",
+    "navigation.footer",
+    "navigation.expand",
+    "navigation.indexes",
+    "navigation.path",
+    "navigation.prune",
+    "navigation.top",
+    "navigation.tracking",
+    "toc.follow",
+    "toc.integrate",
+]
+language = "en"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
