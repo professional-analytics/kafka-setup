@@ -38,16 +38,16 @@ hide:
      xmlns="http://www.w3.org/2000/svg"
      aria-hidden="true"
      focusable="false">
-  <defs>
-    <filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
+<defs>
+<filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="3" result="blur"/>
+<feMerge>
+<feMergeNode in="blur"/>
+<feMergeNode in="blur"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</defs>
 
   <g class="ap-links">
     <path d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
@@ -109,9 +109,17 @@ Apache Kafka is a message broker used in streaming data projects.
 It runs as a local service on your machine and must be installed and
 running before the producers or consumers can work.
 
-This setup is done once and reused across all streaming projects.
-If Kafka is already installed and working on your machine,
-you do not need these steps.
+## Before You Start
+
+Complete [Set Up Python](https://professional-analytics.github.io/setup/)
+first if you need **to install VS Code** and the other project tools.
+
+## Set Up Kafka (Once Per Machine)
+
+This setup is done once and reused across streaming projects.
+
+If Kafka is **already installed** and working on your machine,
+continue with [Kafka Workflows](https://professional-analytics.github.io/kafka/).
 
 <div class="ap-os" data-os="windows" markdown>
 

@@ -93,6 +93,24 @@ Select **Rename** (or press **F2**) and change the name to **kafka**.
 Install **OpenJDK 25**, the Java Development Kit (JDK)
 we will use to run Kafka.
 
+<div class="ap-os" data-os="linux" markdown>
+
+Use the commands for your Linux distribution in Steps 3 and 4.
+If unsure, run:
+
+```shell
+cat /etc/os-release
+```
+
+</div>
+
+<div class="ap-os" data-os="windows linux" markdown>
+
+If **sudo** asks for your password, enter your Linux password.
+No characters may appear as you type. This is normal.
+
+</div>
+
 <div class="ap-os" data-os="windows linux" markdown>
 
 **Ubuntu / Debian (including Windows WSL):**
@@ -269,12 +287,15 @@ file list including
 Run the following commands (one at a time) to:
 
 1. Change directory (cd) to the **kafka** directory.
-2. Generate a unique cluster ID.
-3. Display (echo) the cluster ID.
-4. Format Kafka storage using the standalone configuration.
+2. Configure persistent Kafka storage in your home directory.
+3. Generate a unique cluster ID.
+4. Display (echo) the cluster ID.
+5. Format Kafka storage using the standalone configuration.
 
 ```shell
 cd ~/kafka
+
+sed -i.bak "s|^log.dirs=.*|log.dirs=$HOME/kafka-data|" config/server.properties
 
 KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"
 
@@ -312,7 +333,7 @@ grep -q '^advertised\.listeners=' ~/kafka/config/server.properties \
 
 cat ~/kafka/config/server.properties
 
-cat /tmp/kraft-combined-logs/meta.properties
+cat "$HOME/kafka-data/meta.properties"
 ```
 
 <details markdown>

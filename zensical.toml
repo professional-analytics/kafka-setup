@@ -27,10 +27,10 @@
 # ============================================================
 
 [project]
-site_name = "Professional Analytics | Kafka"
+site_name = "Professional Analytics | Kafka Setup"
 site_url = "https://professional-analytics.github.io/kafka-setup/"
-repo_url = "https://github.com/professional-analytics/kafka"
-repo_name = "professional-analytics/kafka"
+repo_url = "https://github.com/professional-analytics/kafka-setup"
+repo_name = "professional-analytics/kafka-setup"
 site_description = "Set up Apache Kafka locally for streaming data projects."
 docs_dir = "docs"
 site_dir = "site" # WHY: Generated output; ignored by Git.
@@ -61,7 +61,7 @@ property = "G-YV5GSEDP3R" # WHY: Professional Analytics GA4 Measurement ID (shar
 
 [project.extra]
 social = [
-    { icon = "fontawesome/brands/github", link = "https://github.com/professional-analytics/kafka" },
+    { icon = "fontawesome/brands/github", link = "https://github.com/professional-analytics/kafka-setup" },
 ]
 
 # WHY: Same Markdown extensions as setup; snippets needs this table,
