@@ -74,6 +74,8 @@ wsl --install
 ```
 
 Restart your machine when prompted.
+When Ubuntu first opens, create a username and password.
+**Remember the password**; it will be needed later.
 
 ## 3. Verify WSL Works
 

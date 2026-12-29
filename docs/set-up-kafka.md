@@ -107,6 +107,10 @@ sudo apt install -y openjdk-25-jdk curl
 
 <div class="ap-os" data-os="mac" markdown>
 
+This uses Homebrew.
+If **brew** is not found, install it from <https://brew.sh>
+and run the **Next steps** commands it shows.
+
 ```shell
 brew install openjdk@25
 ```
@@ -343,6 +347,23 @@ version=1
 
 - [ ] A Cluster ID was printed.
 - [ ] The last command shows a **cluster.id** line.
+
+To check this setup again later,
+run these in the same kind of terminal
+(WSL on Windows).
+Kafka does not need to be running.
+
+```shell
+java --version
+
+~/kafka/bin/kafka-topics.sh --version
+
+grep -E '^(listeners|advertised\.listeners)=' ~/kafka/config/server.properties
+```
+
+- [ ] Java shows **25**.
+- [ ] Kafka shows **4.4.0**.
+- [ ] Both **listeners** and **advertised.listeners** lines appear.
 
 If things don't work, try a web search or an AI assistant.
 When asking for help, share your commands, results, and screenshots.
