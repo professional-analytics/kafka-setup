@@ -59,7 +59,7 @@ hide:
 </svg>
 
 <div class="ap-hero-text">
-  <p class="ap-kicker">Professional Analytics</p>
+  <p class="ap-kicker"><a href="https://github.com/professional-analytics">Professional Analytics</a></p>
   <h1>Kafka setup.</h1>
   <p class="ap-lede">Stream messages.</p>
   <p class="ap-lede">Once per computer; takes about 40 minutes.</p>
