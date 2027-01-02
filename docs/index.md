@@ -32,64 +32,30 @@ hide:
 
 <div class="ap-hero">
 
-<svg class="ap-network"
-     viewBox="0 0 1200 220"
-     preserveAspectRatio="xMaxYMid slice"
+<!-- Messages flow into a broker, and each color leaves on its own topic. -->
+<svg class="ap-art"
+     viewBox="340 6 312 162"
+     preserveAspectRatio="xMaxYMid meet"
      xmlns="http://www.w3.org/2000/svg"
      aria-hidden="true"
      focusable="false">
-<defs>
-<filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
-<feGaussianBlur stdDeviation="3" result="blur"/>
-<feMerge>
-<feMergeNode in="blur"/>
-<feMergeNode in="blur"/>
-<feMergeNode in="SourceGraphic"/>
-</feMerge>
-</filter>
-</defs>
-
-  <g class="ap-links">
-    <path d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
-    <path d="M500 220 L600 200 L640 120 L800 160 L980 150 L1120 180 L1200 160"/>
-    <path d="M560 40 L640 120 L700 190"/>
-    <path d="M720 60 L800 160 L900 210"/>
-    <path d="M860 90 L940 30 L1020 20 L1160 40 L1200 20"/>
-    <path d="M940 30 L980 150 L1060 80 L1160 40"/>
-    <path d="M800 160 L860 90"/>
-    <path d="M1060 80 L1120 180"/>
-    <path d="M700 190 L800 160"/>
-    <path d="M640 120 L720 60"/>
-  </g>
-
-  <g class="ap-pulses" filter="url(#ap-glow)">
-    <path pathLength="100" style="--d: 7s; --t: 0s"
-          d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
-    <path pathLength="100" style="--d: 9s; --t: -3s"
-          d="M500 220 L600 200 L640 120 L800 160 L980 150 L1120 180 L1200 160"/>
-    <path pathLength="100" style="--d: 6s; --t: -1.5s"
-          d="M860 90 L940 30 L1020 20 L1160 40 L1200 20"/>
-    <path pathLength="100" style="--d: 5s; --t: -4s"
-          d="M940 30 L980 150 L1060 80 L1160 40"/>
-    <path pathLength="100" style="--d: 4s; --t: -2s"
-          d="M720 60 L800 160 L900 210"/>
-  </g>
-
-  <g class="ap-nodes">
-    <circle cx="560" cy="40" r="2.5"/>
-    <circle cx="640" cy="120" r="2.5"/>
-    <circle cx="720" cy="60" r="2.5"/>
-    <circle cx="800" cy="160" r="2.5"/>
-    <circle cx="860" cy="90" r="2.5"/>
-    <circle cx="940" cy="30" r="2.5"/>
-    <circle cx="980" cy="150" r="2.5"/>
-    <circle cx="1060" cy="80" r="2.5"/>
-    <circle cx="1120" cy="180" r="2.5"/>
-    <circle cx="1160" cy="40" r="2.5"/>
-    <circle cx="700" cy="190" r="2.5"/>
-    <circle cx="600" cy="200" r="2.5"/>
-    <circle cx="1020" cy="20" r="2.5"/>
-  </g>
+  <path class="ap-line" d="M350 40 L430 85 M510 85 L560 40 H648"/>
+  <text class="ap-small" x="604" y="31">Topic 1</text>
+  <path class="ap-line" d="M350 85 L430 85 M510 85 L560 85 H648"/>
+  <text class="ap-small" x="604" y="76">Topic 2</text>
+  <path class="ap-line" d="M350 130 L430 85 M510 85 L560 130 H648"/>
+  <text class="ap-small" x="604" y="121">Topic 3</text>
+  <circle class="ap-message" style="--ap-k: 0.05; --in: 45; --out: -45; animation-delay: -0.5s" r="5" fill="var(--ap-c1)"/>
+  <circle class="ap-message" style="--ap-k: 0.16; --in: -45; --out: 0; animation-delay: -1.4s" r="5" fill="var(--ap-c2)"/>
+  <circle class="ap-message" style="--ap-k: 0.27; --in: 0; --out: 45; animation-delay: -2.4s" r="5" fill="var(--ap-c3)"/>
+  <circle class="ap-message" style="--ap-k: 0.38; --in: 45; --out: -45; animation-delay: -3.4s" r="5" fill="var(--ap-c1)"/>
+  <circle class="ap-message" style="--ap-k: 0.49; --in: -45; --out: 0; animation-delay: -4.4s" r="5" fill="var(--ap-c2)"/>
+  <circle class="ap-message" style="--ap-k: 0.61; --in: 0; --out: 45; animation-delay: -5.5s" r="5" fill="var(--ap-c3)"/>
+  <circle class="ap-message" style="--ap-k: 0.72; --in: 45; --out: -45; animation-delay: -6.5s" r="5" fill="var(--ap-c1)"/>
+  <circle class="ap-message" style="--ap-k: 0.83; --in: -45; --out: 0; animation-delay: -7.5s" r="5" fill="var(--ap-c2)"/>
+  <circle class="ap-message" style="--ap-k: 0.94; --in: 0; --out: 45; animation-delay: -8.4s" r="5" fill="var(--ap-c3)"/>
+  <rect class="ap-box" x="430" y="60" width="80" height="50" rx="6" stroke="var(--ap-c1)"/>
+  <text x="470" y="90">Broker</text>
 </svg>
 
 <div class="ap-hero-text">
